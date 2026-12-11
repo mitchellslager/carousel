@@ -20,7 +20,7 @@
     "release": "pnpm --filter @mitchellslager/carousel build && changeset publish"
   },
   "devDependencies": {
-    "@changesets/changelog-github": "^1.0.1",
+    "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.1.0",
     "oxlint": "^1.96.0",
     "prettier": "^3.10.1",
