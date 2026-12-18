@@ -21,9 +21,9 @@
   },
   "devDependencies": {
     "@changesets/changelog-github": "^1.0.1",
-    "@changesets/cli": "^3.1.0",
-    "oxlint": "^1.97.0",
-    "prettier": "^3.10.2",
+    "@changesets/cli": "^3.2.0",
+    "oxlint": "^1.98.0",
+    "prettier": "^3.10.3",
     "prettier-plugin-tailwindcss": "^0.8.1",
     "typescript": "^7.0.2"
   }
